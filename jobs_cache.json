@@ -1444,14 +1444,16 @@
   "8a6377bb312acbc6": {
     "title": "Project Manager - Underground Transmission",
     "company": "Black & Veatch",
-    "status": "new",
-    "first_seen": "2026-10-01"
+    "status": "dismissed",
+    "first_seen": "2026-10-01",
+    "updated_at": "2026-11-30T19:09:10.387Z"
   },
   "456b02c92dd77d91": {
     "title": "Project Manager - Transmission",
     "company": "Black & Veatch",
-    "status": "new",
-    "first_seen": "2026-10-01"
+    "status": "dismissed",
+    "first_seen": "2026-10-01",
+    "updated_at": "2026-11-30T19:09:10.051Z"
   },
   "ea6d0774e396319c": {
     "title": "Managing Consultant (Enterprise Data Architect)",
