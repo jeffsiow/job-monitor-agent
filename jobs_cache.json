@@ -4336,97 +4336,113 @@
   "1214bd64d21b4bd1": {
     "title": "Hexagon SmartPlant 3D (S3D) Lead Administrator",
     "company": "Black & Veatch",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:37:48.954Z"
   },
   "0f6d3af9b4ff2fe2": {
     "title": "Journeyperson 1 Heavy Equipment Technician AMENDMENT",
     "company": "City of Calgary",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:37:54.904Z"
   },
   "eb1ee04c66361a61": {
     "title": "Read More",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:37:56.068Z"
   },
   "e6875d8dc1a820f6": {
     "title": "Read More",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:37:56.807Z"
   },
   "5f265a6871b969f3": {
     "title": "Read More",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:37:57.190Z"
   },
   "bb274f54488766a4": {
     "title": "Read More",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:37:58.002Z"
   },
   "6e98bf5a639b7920": {
     "title": "Technology Executive - Life Sciences, Manufacturing",
     "company": "Apex Systems",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:00.670Z"
   },
   "42d1342022f56632": {
     "title": "Senior Solutions Sales Executive, Infor Healthcare",
     "company": "Apex Systems",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:02.076Z"
   },
   "28c75fccab889874": {
     "title": "Forward Deployment Engineer",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:05.443Z"
   },
   "b9c42be37b5ca1cd": {
     "title": "Forward Deployed Engineer",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:08.127Z"
   },
   "97f7c5dcf71e0843": {
     "title": "Glen Allen",
     "company": "Apex Systems",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:10.596Z"
   },
   "7b26eab68f44a01f": {
     "title": "Glen Allen",
     "company": "Apex Systems",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:11.099Z"
   },
   "727965a61324383a": {
     "title": "Manager, Customer Insights-Onsite- Phoenix",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:12.460Z"
   },
   "8f9a5721dc4bcc6a": {
     "title": "Senior Manager, Customer Insights ( Onsite-Portland Oregon)",
     "company": "SymphonyAI",
-    "status": "new",
-    "first_seen": "2026-12-04"
+    "status": "dismissed",
+    "first_seen": "2026-12-04",
+    "updated_at": "2026-12-07T15:38:15.376Z"
   },
   "60c9bf073d765de7": {
     "title": "System Performance Engineer - Staff/Principal",
     "company": "Seeq",
-    "status": "new",
-    "first_seen": "2026-12-05"
+    "status": "dismissed",
+    "first_seen": "2026-12-05",
+    "updated_at": "2026-12-07T15:37:53.288Z"
   },
   "49879bf840a2bed6": {
     "title": "System Performance Engineer - Staff/Principal",
     "company": "Seeq",
-    "status": "new",
-    "first_seen": "2026-12-05"
+    "status": "dismissed",
+    "first_seen": "2026-12-05",
+    "updated_at": "2026-12-07T15:37:54.444Z"
   }
 }
