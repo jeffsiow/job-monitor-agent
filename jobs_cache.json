@@ -4444,5 +4444,41 @@
     "status": "dismissed",
     "first_seen": "2026-12-05",
     "updated_at": "2026-12-07T15:37:54.444Z"
+  },
+  "a273af7a590788c8": {
+    "title": "OHS Business Services Coordinator",
+    "company": "City of Calgary",
+    "status": "new",
+    "first_seen": "2026-12-08"
+  },
+  "66d882a79f1839c5": {
+    "title": "Calgary Police Service - Director, Facilities Management and Security Services",
+    "company": "City of Calgary",
+    "status": "new",
+    "first_seen": "2026-12-08"
+  },
+  "fe293f2b3ab704eb": {
+    "title": "Security Systems Technician",
+    "company": "City of Calgary",
+    "status": "new",
+    "first_seen": "2026-12-08"
+  },
+  "a231ac4f75469237": {
+    "title": "Support Specialist, Enterprise",
+    "company": "Apex Systems",
+    "status": "new",
+    "first_seen": "2026-12-08"
+  },
+  "a31d920a2d720e2d": {
+    "title": "Delivery, Senior Consultant",
+    "company": "Apex Systems",
+    "status": "new",
+    "first_seen": "2026-12-08"
+  },
+  "dfa4c3653f6a50a4": {
+    "title": "Glen Allen",
+    "company": "Apex Systems",
+    "status": "new",
+    "first_seen": "2026-12-08"
   }
 }
